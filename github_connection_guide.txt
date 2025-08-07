@@ -1,0 +1,34 @@
+GITHUB CONNECTION GUIDE FOR YOUR CAMPUS PLATFORM
+================================================
+
+Since git commands are restricted, use Replit's built-in GitHub connection:
+
+STEP 1: Open Replit's Git Panel
+- Look for the Git/Version Control icon in your left sidebar (branching icon)
+- If you don't see it, try the "Tools" menu
+
+STEP 2: Connect to GitHub
+- Click "Connect to GitHub" or "Link Repository"
+- Authorize Replit to access your GitHub account
+- Enter your repository URL: https://github.com/BATMAN-knight-rgb/Campus-connect
+
+STEP 3: Initial Commit
+- Add commit message: "Campus collaboration platform with Firebase auth and real-time features"
+- Click "Commit and Push"
+
+ALTERNATIVE: Manual Upload
+- Download project as ZIP from Replit
+- Go to: https://github.com/BATMAN-knight-rgb/Campus-connect  
+- Upload all files manually
+
+Your repository will include:
+✓ Complete campus collaboration platform
+✓ Firebase authentication system
+✓ Student/Organizer/Admin dashboards  
+✓ Virtual study rooms with WebRTC
+✓ Event management system
+✓ Peer tutoring platform
+✓ Real-time WebSocket features
+✓ Professional README and documentation
+
+The platform is production-ready and fully functional!
